@@ -1,0 +1,28 @@
+{
+  "RegionInfo": {
+    "ClientDataMd5": "{\"remoteName\": \"data_versions\", \"md5\": \"60963f018ff20529bbf4c147dec0b2d0\", \"hash\": \"1fbe01188b30b30c\", \"fileSize\": 71416}\r\n{\"remoteName\": \"data_versions_medium\", \"md5\": \"d13dd8dac1ca83f64385bc3babc14314\", \"hash\": \"a1fe284df8507baf\", \"fileSize\": 7002}",
+    "ResourceUrl": "https://autopatchcn.yuanshen.com/client_game_res/7.3_live",
+    "NextResourceUrl": "https://autopatchcn.yuanshen.com/client_game_res/7.3_live",
+    "ResourceUrlBak": "7.3_live",
+    "DataUrl": "https://autopatchcn.yuanshen.com/client_design_data/7.3_live",
+    "NextResVersionConfig": {
+      "Md5": "0",
+      "ReleaseTotalSize": "0",
+      "Branch": "7.3_live"
+    },
+    "ResVersionConfig": {
+      "Version": 50108615,
+      "Md5": "{\"remoteName\": \"res_versions_external\", \"md5\": \"564aaecdff9c9126b308a149e9c3c1d3\", \"hash\": \"fcd9d9bf726f75d3\", \"fileSize\": 262958}\r\n{\"remoteName\": \"res_versions_medium\", \"md5\": \"e40fbbdfec4b3cf5cec8cedb5979f835\", \"hash\": \"9143efb26c6b76de\", \"fileSize\": 14183}\r\n{\"remoteName\": \"res_versions_streaming\", \"md5\": \"3af76a76fcaea74c2fa5faef41f49a7e\", \"hash\": \"5d30eedf465173fb\", \"fileSize\": 1335}\r\n{\"remoteName\": \"base_revision\", \"md5\": \"cf06efbeaf6b866b9be2edccde662854\", \"hash\": \"ff1d5598324546eb\", \"fileSize\": 19}\r\n{\"remoteName\": \"patch_node_versions\", \"md5\": \"8555e43f7d39f17eda7ca0b597ab0d38\", \"hash\": \"2d2adf6afdb5bf0d\", \"fileSize\": 7858}",
+      "ReleaseTotalSize": "0",
+      "VersionSuffix": "cc282d032d",
+      "Branch": "7.3_live"
+    },
+    "GameBiz": "hk4e_cn",
+    "AreaType": "CN",
+    "ClientDataVersion": 50111167,
+    "ClientSilenceDataVersion": 50111167,
+    "ClientVersionSuffix": "331a352ccf",
+    "ClientSilenceVersionSuffix": "331a352ccf"
+  },
+  "Retcode": 0
+}

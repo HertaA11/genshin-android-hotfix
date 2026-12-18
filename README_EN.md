@@ -61,6 +61,7 @@ Each available version branch has a corresponding JSON file.
 | 7.0.0 | [CNRELAndroid7.0.0.json](https://raw.githubusercontent.com/HertaA11/genshin-android-hotfix/main/CNRELAndroid7.0.0.json) |
 | 7.1.0 | [CNRELAndroid7.1.0.json](https://raw.githubusercontent.com/HertaA11/genshin-android-hotfix/main/CNRELAndroid7.1.0.json) |
 | 7.2.0 | [CNRELAndroid7.2.0.json](https://raw.githubusercontent.com/HertaA11/genshin-android-hotfix/main/CNRELAndroid7.2.0.json) |
+| 7.3.0 | [CNRELAndroid7.3.0.json](https://raw.githubusercontent.com/HertaA11/genshin-android-hotfix/main/CNRELAndroid7.3.0.json) |
 
 ## Android APK Downloads
 
@@ -118,6 +119,7 @@ Each available version branch has a corresponding JSON file.
 | 7.0.0 | [yuanshen_7.0.0.apk](https://autopatchcn.yuanshen.com/client_app/download/Android/20260803155301_dVPuDB44YQg4Wkwy/mihoyo/yuanshen_7.0.0.apk) |
 | 7.1.0 | [yuanshen_7.1.0.apk](https://autopatchcn.yuanshen.com/client_app/download/Android/20260915143557_znpK0stDcvvXlIk8/mihoyo/yuanshen_7.1.0.apk) |
 | 7.2.0 | [yuanshen_7.2.0.apk](https://autopatchcn.yuanshen.com/client_app/download/Android/20261027110316_Uvvf0u1NGU12XxLj/mihoyo/yuanshen_7.2.0.apk) |
+| 7.3.0 | [yuanshen_7.3.0.apk](https://autopatchcn.yuanshen.com/client_app/download/Android/20261208104656_bcIiefE5lozw3vdk/ydbackup319/yuanshen_7.3.0.apk) |
 
 Versions 3.2.0 and 3.4.0 are omitted because the official removed those versions.
 
